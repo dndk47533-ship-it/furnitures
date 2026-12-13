@@ -1,0 +1,235 @@
+html {
+    height: 100%;
+  background: 50% 50% no-repeat
+    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f5f0e8;
+}
+
+.header-1 {
+    width: 100%;
+    height: 100px;
+    background-image: linear-gradient(to right bottom, #3b2900, #773a00);
+    border-bottom: 4px solid #000000;
+    position: fixed;
+    z-index: 1000;
+}
+
+.mebel-777 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+}
+
+.mebel-777 h1 {
+    cursor: pointer;
+}
+
+.glavnaya {
+    display: flex;
+    gap: 25px;
+}
+
+.glavnaya a {
+    background-color: #180f00;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.glavnaya a:hover {
+    transform: scale(1.1);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    color: #4a3328;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #8a7565;
+}
+
+.hero img {
+    width: 45%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.hero-content {
+    width: 45%;
+}
+
+.hero-content a {
+    background-color: #6b4632;
+    color: white;
+    padding: 20px 35px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+    box-shadow: 5px 5px 3px 0 black;
+}
+
+.hero-content a:hover {
+    background-color: #4a3328;
+    transform: scale(0.9);
+    box-shadow: 0 0 0 0;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.products img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.product-card {
+    max-width: 500px;
+    overflow: hidden;
+    background-image: linear-gradient(to right bottom, rgb(192, 115, 0), #6b4632);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 5px 4px 5px rgb(80, 57, 8);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.information a {
+    background-color: #6b4632;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.information a:hover {
+    transform: scale(1.1);
+}
+
+.footer {
+  background-image: linear-gradient(to right bottom, #3b2900, #773a00);
+  border-top: 4px solid black;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer h2 {
+  color: white;
+  font-size: 28px;
+}
+
+.footer h2 span {
+  color: red;
+}
+
+.footer p {
+  color: #aaa;
+}
+
+.footer-info {
+  margin-top: 25px;
+  border-top: 1px solid #333;
+  padding-top: 15px;
+}
+
+.catalog-html header {
+    position: relative;
+    background-image: linear-gradient(to right bottom, #3b2900, #773a00);
+}
+
+.catalog img {
+    padding: 10px;
+    margin-top: 50px;
+    width: 600px;
+    height: 400px;
+}
+
+@media (max-width: 768px)
+{
+    header {
+        padding: 15px 20px;
+    }
+
+    header nav {
+        gap: 15px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+@media (max-width: 480px)
+{
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    button {
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
